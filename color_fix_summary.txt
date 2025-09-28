@@ -1,0 +1,61 @@
+# ColorUtils 颜色常量更新修复总结
+
+在更新ColorUtils工具类时，我们修改了一些颜色常量的名称，导致在应用的其他页面使用这些常量时出现编译错误。我们做了以下修复：
+
+## 1. 修改的常量对应关系：
+
+| 旧常量名 | 新常量名 |
+|---------|---------|
+| BG_COLOR | BG_DEFAULT |
+| BG_COLOR_LIGHT | 'rgba(255,255,255,0.9)' |
+| BG_COLOR_CARD | BG_CARD |
+| ACCENT_COLOR_LIGHT | ACCENT_COLOR |
+| TEXT_TERTIARY | TEXT_SECONDARY |
+
+## 2. 修复的文件：
+
+1. **CalendarPage.ets**
+   - 替换了 BG_COLOR → BG_DEFAULT
+   - 替换了 ACCENT_COLOR_LIGHT → ACCENT_COLOR
+   - 替换了 BG_COLOR_CARD → BG_CARD
+
+2. **food_recommend.ets**
+   - 替换了 BG_COLOR → BG_DEFAULT
+   - 替换了 BG_COLOR_LIGHT → 'rgba(255,255,255,0.9)'
+   - 替换了 BG_COLOR_CARD → BG_CARD
+   - 替换了 TEXT_TERTIARY → TEXT_SECONDARY
+
+## 3. 建议后续优化：
+
+1. 在进行代码重构时，最好保持常量命名的向后兼容性，避免出现类似问题
+2. 或者在修改常量名称后，创建一个兼容层，将旧常量名映射到新常量
+3. 使用更一致的命名约定，比如使用 BG_DEFAULT 和 BG_CARD 等相似的命名方式
+
+## 4. 当前ColorUtils工具类常量列表：
+
+```typescript
+// 应用主色调
+static readonly ACCENT_COLOR: string = '#f35626';
+
+// 文本颜色
+static readonly TEXT_PRIMARY: string = '#333333';
+static readonly TEXT_SECONDARY: string = '#666666';
+static readonly TEXT_HINT: string = '#999999';
+
+// 状态颜色
+static readonly SUCCESS: string = '#52C41A';
+static readonly WARNING: string = '#FAAD14';
+static readonly ERROR: string = '#FF4D4F';
+static readonly INFO: string = '#1890FF';
+
+// 背景颜色
+static readonly BG_DEFAULT: string = 'rgba(255,229,204,0.60)';
+static readonly BG_CARD: string = 'rgba(255,255,255,0.8)';
+static readonly BG_HIGHLIGHT: string = 'rgba(255,165,0,0.7)';
+
+// 营养素颜色
+static readonly CARBS_COLOR: string = '#4CAF50';
+static readonly PROTEIN_COLOR: string = '#2196F3';
+static readonly FAT_COLOR: string = '#FF9800';
+static readonly FIBER_COLOR: string = '#9C27B0';
+``` 

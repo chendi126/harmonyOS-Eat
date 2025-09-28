@@ -1,0 +1,48 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Food Tracker Application"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Track your daily food consumption and get reminders"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Food Tracker"
+    },
+    {
+      "name": "widget_label",
+      "value": "Food Reminder"
+    },
+    {
+      "name": "widget_desc",
+      "value": "View your food records and upcoming reminders"
+    },
+    {
+      "name": "next_meal",
+      "value": "Next Meal Reminder"
+    },
+    {
+      "name": "today_records",
+      "value": "Today's Records"
+    },
+    {
+      "name": "no_records",
+      "value": "No food records today"
+    },
+    {
+      "name": "breakfast_time",
+      "value": "Breakfast: 8:00"
+    },
+    {
+      "name": "lunch_time",
+      "value": "Lunch: 12:00"
+    },
+    {
+      "name": "dinner_time",
+      "value": "Dinner: 20:00"
+    }
+  ]
+} 

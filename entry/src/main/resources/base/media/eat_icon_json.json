@@ -1,0 +1,7 @@
+{
+  "eat_icon_json":
+  {
+    "background" : "$media:eat_background",
+    "foreground" : "$media:eat_3"
+  }
+}

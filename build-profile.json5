@@ -1,0 +1,55 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storePassword": "0000001C2A463CF8D3D6FBB429088353355F0F45D6B50DF7C00D0CC29F3C03F947EA76140CFBF2CA92D67A96",
+          "certpath": "D:/Harmony/appKey/吃了吗.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001CD482ACC5A401C60B6E615DC92298AC04842F2E49CE272FC0AB331B14B07AAA3EA21439B66C75A5A6",
+          "profile": "D:/Harmony/appKey/eat_ProdileRelease.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "D:/Harmony/appKey/eat.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.1(13)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

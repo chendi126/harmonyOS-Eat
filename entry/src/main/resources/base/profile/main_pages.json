@@ -1,0 +1,19 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/eat",
+    "pages/CalendarPage",
+    "pages/ICP",
+    "pages/Yinsi",
+    "pages/tab",
+    "pages/menu_select",
+    "pages/menu_page",
+    "pages/decision",
+    "pages/function_select",
+    "pages/Button_style",
+    "pages/record_detail",
+    "pages/record_food",
+    "pages/StatisticsPage",
+    "pages/BudgetManagementPage"
+  ]
+}

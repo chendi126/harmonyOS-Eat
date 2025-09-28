@@ -1,0 +1,48 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "吃了吗"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "记录每日食物消费并获取提醒"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "吃了吗"
+    },
+    {
+      "name": "widget_label",
+      "value": "饮食提醒"
+    },
+    {
+      "name": "widget_desc",
+      "value": "查看您的食物记录和即将到来的提醒"
+    },
+    {
+      "name": "next_meal",
+      "value": "下一餐提醒"
+    },
+    {
+      "name": "today_records",
+      "value": "今日记录"
+    },
+    {
+      "name": "no_records",
+      "value": "今天还没有食物记录"
+    },
+    {
+      "name": "breakfast_time",
+      "value": "早餐: 8:00"
+    },
+    {
+      "name": "lunch_time",
+      "value": "午餐: 12:00"
+    },
+    {
+      "name": "dinner_time",
+      "value": "晚餐: 20:00"
+    }
+  ]
+} 

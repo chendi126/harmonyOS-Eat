@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+    <style>
+        @keyframes plateUp {
+        0% { transform: translateY(100px); opacity: 0; }
+        20% { transform: translateY(0); opacity: 1; }
+        80% { transform: translateY(0); opacity: 1; }
+        100% { transform: translateY(-100px); opacity: 0; }
+        }
+
+        @keyframes foodAppear {
+        0% { transform: scale(0); opacity: 0; }
+        30% { transform: scale(0); opacity: 0; }
+        60% { transform: scale(1.1); opacity: 1; }
+        70% { transform: scale(1); opacity: 1; }
+        80% { transform: scale(1); opacity: 1; }
+        100% { transform: scale(0.5); opacity: 0; }
+        }
+
+        @keyframes steam {
+        0% { transform: translateY(0) scale(0.8); opacity: 0; }
+        40% { transform: translateY(-30px) scale(1); opacity: 0.6; }
+        80% { transform: translateY(-60px) scale(1.2); opacity: 0; }
+        100% { transform: translateY(-60px) scale(1.2); opacity: 0; }
+        }
+
+        @keyframes dingPulse {
+        0% { transform: scale(0.5); opacity: 0; }
+        50% { transform: scale(1.2); opacity: 0.8; }
+        100% { transform: scale(1); opacity: 1; }
+        }
+    </style>
+
+    <!-- 背景 -->
+    <rect width="400" height="300" fill="#f8f9fa" />
+
+    <!-- 盘子动画组 -->
+    <g id="plate" opacity="0">
+        <circle cx="200" cy="250" r="100" fill="#fff" stroke="#ccc" stroke-width="2" />
+        <circle cx="200" cy="250" r="80" fill="#f0f0f0" />
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="5s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0 100;0 0;0 0;0 -100" keyTimes="0;0.2;0.8;1" dur="5s" repeatCount="indefinite" />
+    </g>
+
+    <!-- 食物动画组 -->
+    <g id="food" opacity="0">
+        <!-- 汉堡面包底部 -->
+        <path d="M140 190 Q200 170 260 190 L250 200 Q200 185 150 200 Z" fill="#f2c063" />
+
+        <!-- 肉饼 -->
+        <path d="M150 200 Q200 190 250 200 L245 215 Q200 205 155 215 Z" fill="#8B4513" />
+
+        <!-- 奶酪 -->
+        <path d="M155 215 Q200 210 245 215 L240 225 Q200 220 160 225 Z" fill="#FFD700" />
+
+        <!-- 番茄 -->
+        <path d="M160 225 Q200 220 240 225 L235 235 Q200 230 165 235 Z" fill="#FF4500" />
+
+        <!-- 生菜 -->
+        <path d="M165 235 Q200 232 235 235 L230 245 Q200 240 170 245 Z" fill="#228B22" />
+
+        <!-- 汉堡面包顶部 -->
+        <path d="M140 190 Q200 160 260 190 L260 180 Q200 150 140 180 Z" fill="#f2c063" />
+
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3;0.6;0.8;1" dur="5s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="scale" values="0;0;1.1;1;0.5" keyTimes="0;0.3;0.6;0.7;1" dur="5s" repeatCount="indefinite" />
+    </g>
+
+    <!-- 蒸汽 -->
+    <g id="steam">
+        <path d="M180 160 C185 150, 195 145, 200 140 C205 145, 215 150, 220 160" fill="none" stroke="#b3e5fc" stroke-width="2" opacity="0">
+            <animate attributeName="opacity" values="0;0.6;0;0" keyTimes="0;0.4;0.8;1" dur="3s" repeatCount="indefinite" />
+            <animate attributeName="d" values="M180 160 C185 150, 195 145, 200 140 C205 145, 215 150, 220 160; M180 130 C185 120, 195 115, 200 110 C205 115, 215 120, 220 130; M180 100 C185 90, 195 85, 200 80 C205 85, 215 90, 220 100; M180 100 C185 90, 195 85, 200 80 C205 85, 215 90, 220 100" keyTimes="0;0.4;0.8;1" dur="3s" repeatCount="indefinite" />
+        </path>
+        <path d="M170 150 C175 140, 185 135, 190 130 C195 135, 205 140, 210 150" fill="none" stroke="#b3e5fc" stroke-width="2" opacity="0">
+            <animate attributeName="opacity" values="0;0.6;0;0" keyTimes="0;0.4;0.8;1" dur="3s" begin="0.5s" repeatCount="indefinite" />
+            <animate attributeName="d" values="M170 150 C175 140, 185 135, 190 130 C195 135, 205 140, 210 150; M170 120 C175 110, 185 105, 190 100 C195 105, 205 110, 210 120; M170 90 C175 80, 185 75, 190 70 C195 75, 205 80, 210 90; M170 90 C175 80, 185 75, 190 70 C195 75, 205 80, 210 90" keyTimes="0;0.4;0.8;1" dur="3s" begin="0.5s" repeatCount="indefinite" />
+        </path>
+    </g>
+
+    <!-- 铃铛和提示文字 -->
+    <g id="ding" opacity="0" transform="translate(200, 100)">
+        <path d="M20,10 C20,5 25,0 30,0 C35,0 40,5 40,10 C40,15 35,20 30,20 C25,20 20,15 20,10 Z" fill="#FFD700" />
+        <rect x="25" y="10" width="10" height="20" fill="#FFD700" />
+        <circle cx="30" cy="40" r="5" fill="#FFD700" />
+        <text x="0" y="70" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#333">叮！</text>
+        <animate attributeName="opacity" values="0;0;0;1" keyTimes="0;0.8;0.85;1" dur="5s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="scale" values="0.5;0.5;1.2;1" keyTimes="0;0.8;0.85;1" dur="5s" repeatCount="indefinite" />
+    </g>
+</svg>

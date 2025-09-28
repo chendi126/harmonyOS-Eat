@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="180px" height="18px" viewBox="0 0 180 18" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="chopstick" fill="#8B4513" x="0" y="0" width="180" height="18" rx="3"></rect>
+        <rect id="highlight" fill="#D2B48C" x="20" y="3" width="140" height="2" rx="1"></rect>
+        <rect id="shadow" fill-opacity="0.3" fill="#000000" x="20" y="12" width="140" height="3" rx="1"></rect>
+    </g>
+</svg> 

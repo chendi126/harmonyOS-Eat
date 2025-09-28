@@ -1,0 +1,128 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "eat"
+    },
+    {
+      "name": "notification_permission_reason",
+      "value": "Need to send notifications to remind you about eating"
+    },
+    {
+      "name": "reminder_permission_reason",
+      "value": "Need to set timed reminders for your meals"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "form_description"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "form_label"
+    },
+    {
+      "name": "eat_card_desc",
+      "value": "This is a service widget."
+    },
+    {
+      "name": "eat_card_display_name",
+      "value": "widget"
+    },
+    {
+      "name": "card_list_title",
+      "value": "Title"
+    },
+    {
+      "name": "card_list_content",
+      "value": "Introduction"
+    },
+    {
+      "name": "widget_search",
+      "value": "discover more"
+    },
+    {
+      "name": "widget_explored",
+      "value": "explored"
+    },
+    {
+      "name": "widget_study",
+      "value": "study"
+    },
+    {
+      "name": "widget_activity",
+      "value": "activity"
+    },
+    {
+      "name": "widget_mine",
+      "value": "mine"
+    },
+    {
+      "name": "widget_more",
+      "value": "more Info"
+    },
+    {
+      "name": "widget_desc",
+      "value": "This is a service widget."
+    },
+    {
+      "name": "widget_display_name",
+      "value": "widget"
+    },
+    {
+      "name": "eat_desc",
+      "value": "This is a service widget."
+    },
+    {
+      "name": "eat_display_name",
+      "value": "widget1"
+    },
+    {
+      "name": "widget1_desc",
+      "value": "This is a service widget."
+    },
+    {
+      "name": "widget1_display_name",
+      "value": "widget1"
+    },
+    {
+      "name": "widget2_desc",
+      "value": "This is a service widget."
+    },
+    {
+      "name": "widget2_display_name",
+      "value": "widget2"
+    },
+    {
+      "name": "widget3_desc",
+      "value": "eat.eat.eat"
+    },
+    {
+      "name": "widget3_display_name",
+      "value": "widget"
+    },
+    {
+      "name": "widget4_desc",
+      "value": "This is a service widget."
+    },
+    {
+      "name": "widget4_display_name",
+      "value": "widget4"
+    },
+    {
+      "name": "widget5_desc",
+      "value": "This is a service widget."
+    },
+    {
+      "name": "widget5_display_name",
+      "value": "widget3"
+    }
+  ]
+}
